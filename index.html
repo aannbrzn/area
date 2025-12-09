@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aria</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&family=DM+Sans:opsz,wght@9..40,100..1000&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container flex align-items-center justify-content-between">
+            <div class="logo">
+                <a class="logo__link"  href="#">
+                    Area
+                </a>
+            </div>
+            <nav class="menu header__menu">
+                <ul class="menu__list flex align-items-center">
+                    <li class="menu__item"> <a class="menu__link" href="#">Benefits</a> </li>
+                    <li class="menu__item"> <a class="menu__link" href="#">Specifications</a> </li>
+                    <li class="menu__item"> <a class="menu__link" href="#">How-to</a> </li>
+                    <li class="menu__item"> <a class="menu__link" href="#">Contact Us</a> </li>
+                </ul>
+            </nav>
+            <a class="button header__button" href="#">Learn More</a>
+            <div class="burger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+    
+     <section class="first_display">
+        <div class="container">
+            <h1 class="first_h1">Browse everything.</h1>
+            <img class="first_img flex justify-content-between" src="img/Hero image.png" alt="Ipad">
+            <img src="img/Hero image-1.png" alt="tablet" class="first_img_tablet">
+            <img src="img/Hero image-2.png" alt="mobil" class="first_img_mobil">
+        </div>
+    </section>
+
+    <section class="trust">
+        <div class="container">
+            <p class="trust_text text">Trusted by:</p>
+            <div class="trust_logos flex justify-content-space-around">
+                <a href="#" class="logoipsum" > <img class="logoipsum_img" src="img/Logo 1.png" alt=""></a> 
+                <a href="#" class="logoipsum" > <img class="logoipsum_img" src="img/Logo 2.png" alt=""></a> 
+                <a href="#" class="logoipsum" > <img class="logoipsum_img" src="img/Logo 3.png" alt=""></a> 
+                <a href="#" class="logoipsum" > <img class="logoipsum_img" src="img/Logo 4.png" alt=""></a> 
+                <a href="#" class="logoipsum" > <img class="logoipsum_img" src="img/Logo 5.png" alt=""></a> 
+                <a href="#" class="logoipsum" > <img class="logoipsum_img" src="img/Logo 6.png" alt=""></a> 
+            </div>
+        </div>
+    </section>
+
+    <section class="benefits">
+        <div class="container">
+            <div class="benefits_text">
+                <p class="b_txt_1 text">Benefits</p>
+                <h2 class="benefits_h2">We’ve cracked the code.</h2>
+                <p class="b_txt_2 text">Area provides real insights, without the data overload.</p>
+            </div>
+
+            <div class="benefits_advantages">
+                <div class="advantages_item">
+                    <img src="img/Cable icon.png" alt="" class="item_img">
+                    <h3 class="item_h3">Amplify Insights</h3>
+                    <p class="item_text text">Unlock data-driven decisions with comprehensive analytics, revealing key opportunities for strategic regional growth.</p>
+                </div>
+                <div class="advantages_item">
+                    <img src="img/Earth icon.png" alt="" class="item_img">
+                    <h3 class="item_h3">Control Your Global Presence</h3>
+                    <p class="item_text text">Manage and track satellite offices, ensuring consistent performance and streamlined operations everywhere.</p>
+                </div>
+                <div class="advantages_item">
+                    <img src="img/Account icon.png" alt="" class="item_img">
+                    <h3 class="item_h3">Remove Language Barriers</h3>
+                    <p class="item_text text">Adapt to diverse markets with built-in localization for clear communication and enhanced user experience.</p>
+                </div>
+                <div class="advantages_item">
+                    <img src="img/Chart icon.png" alt="" class="item_img">
+                    <h3 class="item_h3">Visualize Growth</h3>
+                    <p class="item_text text">Generate precise, visually compelling reports that illustrate your growth trajectories across all regions.</p>
+                </div>
+            </div>
+            <img src="img/mountains.png" alt="" class="mountains">
+            <img src="img/mountains1.png" alt="" class="mountains1">
+            <img src="img/mountains2.png" alt="" class="mountains2">
+        </div>
+    </section>
+
+    <section class="big_picture container flex">
+        <div class="big_picture_text_block">
+            <div class="big_picture_hero_text">
+                <h2 class="big_picture_h2">See the Big Picture</h2>
+                <p class="text">Area turns your data into clear, vibrant visuals that show you exactly what's happening in each region.</p>
+            </div>
+
+            <div class="big_picture_advantages">
+                <div class="advantage_item flex">
+                    <span class="number">01</span>
+                    <p class="big_picture_text">Spot Trends in Seconds: No more digging through numbers. </p>
+                </div>
+                <div class="advantage_item flex">
+                    <span class="number">02</span>
+                    <p class="big_picture_text">Get Everyone on the Same Page: Share easy-to-understand reports with your team. </p>
+                </div>
+                <div class="advantage_item flex">
+                    <span class="number">03</span>
+                    <p class="big_picture_text">Make Presentations Pop: Interactive maps and dashboards keep your audience engaged.</p>
+                </div>
+                <div class="advantage_item flex">
+                    <span class="number">04</span>
+                    <p class="big_picture_text">Your Global Snapshot: Get a quick, clear overview of your entire operation.</p>
+                </div>
+            </div>
+            <button class="button_secondary button">Discover More</button>
+        </div>
+        <div class="b_p_img">
+            <img src="img/Features carousel v1.png" alt="" class="big_picture_img">
+            <img src="img/Features carousel v1-1.png" alt="" class="big_picture_img1">
+            <img src="img/Features carousel v1-2.png" alt="" class="big_picture_img2">
+        </div>
+    </section>
+
+    <section class="specs container">
+        <p class="specs_text">Specs</p>
+        <h2>Why Choose Area?</h2>
+        <p class="text">You need a solution that keeps up. That’s why we developed Area. A developer-friendly approach to streamline your business. </p>
+        <button class="button button_secondary">Discover More</button>
+    </section>
+
+    <section class="smith container flex">
+        <div class="smith_img_block">
+            <img src="img/Image.png" alt="" class="smith_decktop">
+            <img src="img/Image-1.png" alt="" class="smith_tablet">
+            <img src="img/Image-2.png" alt="" class="smith_mobil">
+        </div>
+        <div class="smith_text_block">
+            <p class="quote">“I was skeptical, but Area has completely transformed the way I manage my business. The data visualizations are so clear and intuitive, and the platform is so easy to use. I can't imagine running my company without it.”</p>
+            <p class="autor text">John Smith</p>
+            <p class="head-of-data">Head of Data</p>
+        </div>
+    </section>
+
+    <section class="map container">
+        <div class="map_hb flex justify-content-between">
+            <h2 class="map_h2">Map Your Success</h2>
+            <button class="button button_secondary">Discover More</button>
+        </div>
+        <div class="stages flex">
+            <div class="stage">
+                <p class="number number_stage">01</p>
+                <h4 class="h4_stage">Get Started</h4>
+                <p class="text">With our intuitive setup, you’re up and running in minutes.</p>
+            </div>
+            <div class="stage">
+                <p class="number_stage">02</p>
+                <h4 class="h4_stage">Customize and Configure</h4>
+                <p class="text">Adapt Area to your specific requirements and preferences.</p>
+            </div><div class="stage">
+                <p class="number number_stage">03</p>
+                <h4 class="h4_stage">Grow Your Business</h4>
+                <p class="text">Make informed decisions to exceed your goals.</p>
+            </div>
+        </div>
+        <div class="map_img">
+            <img src="img/Image container.png" alt="" class="map_decktop">
+            <img src="img/Image container-1.png" alt="" class="map_tablet">
+            <img src="img/Image container-2.png" alt="" class="map_mobil">
+        </div>
+    </section>
+
+    <section class="connect container">
+        <h2>Connect with us</h2>
+        <p class="text">Schedule a quick call to learn how Area can turn your regional data into a powerful advantage.</p>
+        <button class="button connect_button">Learn More</button>
+    </section>
+
+    <footer class="container">
+        <nav class="menu header__menu">
+            <ul class="menu__list flex align-items-center">
+                <li class="menu__item"> <a class="menu__link" href="#">Benefits</a> </li>
+                <li class="menu__item"> <a class="menu__link" href="#">Specifications</a> </li>
+                <li class="menu__item"> <a class="menu__link" href="#">How-to</a> </li>
+            </ul>
+        </nav>
+        <div class="footer_bottom0 flex justify-content-between">
+            <img src="img/Logo.png" alt="" class="footer_img">
+            <p class="text footer_text">Area. 2025</p>
+            <p class="text footer_text">All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+
+</body>
+</html>
